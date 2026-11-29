@@ -486,12 +486,12 @@
         "translationError": "标题中的数字未完整保留"
       }
     ],
-    "checkedAt": "2026-11-28T20:59:34.240132Z",
-    "attemptedAt": "2026-11-28T20:59:34.240132Z",
+    "checkedAt": "2026-11-29T02:12:07.482410Z",
+    "attemptedAt": "2026-11-29T02:12:07.482410Z",
     "revision": "28d5e19d20b8fc71",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-11-28T21:00:16.086772Z",
+      "attemptedAt": "2026-11-29T02:12:49.407142Z",
       "pending": 7,
       "error": "部分标题翻译失败，保留原题"
     }
