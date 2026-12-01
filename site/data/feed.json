@@ -499,7 +499,7 @@
     "revision": "c44ba9a5be43ed73",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-01T02:26:45.453621Z",
+      "attemptedAt": "2026-12-01T16:38:04.685651Z",
       "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
@@ -581,7 +581,7 @@
         "status": "finished",
         "score": "3–0",
         "venue": "Estadio Alfredo Di Stéfano",
-        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
+        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino",
         "source": "皇家马德里官网"
       },
       {
@@ -607,7 +607,7 @@
         "status": "finished",
         "score": "3–1",
         "venue": "Estadio Alfredo Di Stéfano",
-        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
+        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino",
         "source": "皇家马德里官网"
       },
       {
@@ -633,7 +633,7 @@
         "status": "scheduled",
         "score": null,
         "venue": "Estadio Alfredo Di Stéfano",
-        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino",
+        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
         "source": "皇家马德里官网"
       },
       {
@@ -646,7 +646,7 @@
         "status": "scheduled",
         "score": null,
         "venue": "Estadio de Mendizorroza",
-        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino",
+        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
         "source": "皇家马德里官网"
       },
       {
@@ -659,7 +659,7 @@
         "status": "scheduled",
         "score": null,
         "venue": "Stadio Tre Fontane",
-        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino",
+        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
         "source": "皇家马德里官网"
       },
       {
@@ -672,7 +672,7 @@
         "status": "scheduled",
         "score": null,
         "venue": "Estadio Municipal Aceró (La Palma)",
-        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino",
+        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
         "source": "皇家马德里官网"
       },
       {
@@ -780,9 +780,9 @@
         "source": "皇家马德里官网"
       }
     ],
-    "checkedAt": "2026-11-30T08:57:22.103937Z",
-    "attemptedAt": "2026-11-30T08:57:22.103937Z",
-    "revision": "8f3cdf969fb28650",
+    "checkedAt": "2026-12-01T16:37:13.641819Z",
+    "attemptedAt": "2026-12-01T16:37:13.641819Z",
+    "revision": "57587fa18d219737",
     "error": null
   },
   "mode": "github",
