@@ -4,8 +4,8 @@
       {
         "title": "Horarios y resultados de las madridistas convocadas con sus selecciones",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-28",
-        "publishedAt": "2026-11-28T08:36:00.000Z",
+        "publishedDate": "2026-12-01",
+        "publishedAt": "2026-12-01T08:36:00.000Z",
         "source": "皇家马德里官网",
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/horarios-de-las-madridistas-convocadas-con-sus-selecciones-26-11-2026",
@@ -16,6 +16,24 @@
           "sourceTitle": "Horarios y resultados de las madridistas convocadas con sus selecciones",
           "glossaryRevision": "2b5477aa62756a42",
           "translatedAt": "2026-11-27T22:04:13.173022Z",
+          "method": "neural-model"
+        }
+      },
+      {
+        "title": "Silvia Cristóbal, la jugadora madridista más joven en debutar con la selección española (foto cedida por la RFEF)",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-11-30",
+        "publishedAt": "2026-11-30T16:22:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/silvia-cristobal-la-jugadora-madridista-mas-joven-en-debutar-con-la-seleccion-espanola-foto-cedida-por-la-rfef-30-11-2026",
+        "titleZh": "马德里队首次亮相西班牙国家队的最年轻球员S·克里斯托瓦尔 (照片由RFEF提供)",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Silvia Cristóbal, la jugadora madridista más joven en debutar con la selección española (foto cedida por la RFEF)",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-01T02:26:45.453621Z",
           "method": "neural-model"
         }
       },
@@ -474,25 +492,15 @@
           "translatedAt": "2026-11-01T21:14:33.243755Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Once inicial del Real Madrid ante el Sevilla",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-01",
-        "publishedAt": "2026-11-01T10:52:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/once-inicial-del-real-madrid-ante-el-sevilla-01-11-2026",
-        "translationError": "标题中的数字未完整保留"
       }
     ],
-    "checkedAt": "2026-11-30T11:46:33.529842Z",
-    "attemptedAt": "2026-11-30T11:46:33.529842Z",
-    "revision": "28d5e19d20b8fc71",
+    "checkedAt": "2026-12-01T02:25:52.252281Z",
+    "attemptedAt": "2026-12-01T02:25:52.252281Z",
+    "revision": "c44ba9a5be43ed73",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-11-30T11:47:18.915147Z",
-      "pending": 7,
+      "attemptedAt": "2026-12-01T02:26:45.453621Z",
+      "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
   },
