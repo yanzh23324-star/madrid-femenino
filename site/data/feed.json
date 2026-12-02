@@ -4,8 +4,8 @@
       {
         "title": "Horarios y resultados de las madridistas convocadas con sus selecciones",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-12-01",
-        "publishedAt": "2026-12-01T08:36:00.000Z",
+        "publishedDate": "2026-12-02",
+        "publishedAt": "2026-12-02T08:36:00.000Z",
         "source": "皇家马德里官网",
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/horarios-de-las-madridistas-convocadas-con-sus-selecciones-26-11-2026",
@@ -494,12 +494,12 @@
         }
       }
     ],
-    "checkedAt": "2026-12-01T21:23:27.095074Z",
-    "attemptedAt": "2026-12-01T21:23:27.095074Z",
-    "revision": "c167b3c6a8f5b6d3",
+    "checkedAt": "2026-12-02T17:31:04.632829Z",
+    "attemptedAt": "2026-12-02T17:31:04.632829Z",
+    "revision": "ff48fe8ed933fd1f",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-01T21:24:14.639108Z",
+      "attemptedAt": "2026-12-02T17:32:01.316629Z",
       "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
