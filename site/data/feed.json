@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "BMW España entrega los vehículos oficiales al primer equipo femenino",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-03",
+        "publishedAt": "2026-12-03T11:58:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/bmw-equipo-femenino-03-12-2026",
+        "titleZh": "宝马西班牙将官方车辆交给第一支女车队",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "BMW España entrega los vehículos oficiales al primer equipo femenino",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-03T19:36:48.432533Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Horarios y resultados de las madridistas convocadas con sus selecciones",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-02",
@@ -474,32 +492,14 @@
           "translatedAt": "2026-11-01T21:14:33.243755Z",
           "method": "football-rule"
         }
-      },
-      {
-        "title": "Victoria a domicilio ante el Sevilla",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-01",
-        "publishedAt": "2026-11-01T10:54:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "比赛战报",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/cronica-sevilla-real-madrid-j9-liga-f-01-11-2026",
-        "titleZh": "在塞维利亚的家中取得胜利",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Victoria a domicilio ante el Sevilla",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-01T21:14:33.243755Z",
-          "method": "neural-model"
-        }
       }
     ],
-    "checkedAt": "2026-12-02T17:31:04.632829Z",
-    "attemptedAt": "2026-12-02T17:31:04.632829Z",
-    "revision": "ff48fe8ed933fd1f",
+    "checkedAt": "2026-12-03T19:35:56.262167Z",
+    "attemptedAt": "2026-12-03T19:35:56.262167Z",
+    "revision": "1ee7474adec2ac45",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-02T22:01:37.546997Z",
+      "attemptedAt": "2026-12-03T19:36:48.432533Z",
       "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
