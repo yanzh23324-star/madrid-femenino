@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "Horarios y resultados de las madridistas convocadas con sus selecciones",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-05",
+        "publishedAt": "2026-12-05T08:36:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/horarios-de-las-madridistas-convocadas-con-sus-selecciones-26-11-2026",
+        "titleZh": "马德里队召开的比赛时间表和结果",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Horarios y resultados de las madridistas convocadas con sus selecciones",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-11-27T22:04:13.173022Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Lecciones con Toletti e Irune",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-03",
@@ -34,24 +52,6 @@
           "sourceTitle": "BMW España entrega los vehículos oficiales al primer equipo femenino",
           "glossaryRevision": "2b5477aa62756a42",
           "translatedAt": "2026-12-03T19:36:48.432533Z",
-          "method": "neural-model"
-        }
-      },
-      {
-        "title": "Horarios y resultados de las madridistas convocadas con sus selecciones",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-12-02",
-        "publishedAt": "2026-12-02T08:36:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/horarios-de-las-madridistas-convocadas-con-sus-selecciones-26-11-2026",
-        "titleZh": "马德里队召开的比赛时间表和结果",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Horarios y resultados de las madridistas convocadas con sus selecciones",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-27T22:04:13.173022Z",
           "method": "neural-model"
         }
       },
@@ -494,12 +494,12 @@
         "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-05T02:29:44.706505Z",
-    "attemptedAt": "2026-12-05T02:29:44.706505Z",
-    "revision": "b0febc7fa8b99f0c",
+    "checkedAt": "2026-12-05T12:09:25.070185Z",
+    "attemptedAt": "2026-12-05T12:09:25.070185Z",
+    "revision": "eb714eead764f114",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-05T08:23:34.013789Z",
+      "attemptedAt": "2026-12-05T12:10:03.611160Z",
       "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
