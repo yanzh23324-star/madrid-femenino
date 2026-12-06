@@ -494,12 +494,12 @@
         "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-06T02:24:01.639025Z",
-    "attemptedAt": "2026-12-06T02:24:01.639025Z",
-    "revision": "cf8b5fa20cdf2f20",
+    "checkedAt": "2026-12-06T12:06:02.002745Z",
+    "attemptedAt": "2026-12-06T12:06:02.002745Z",
+    "revision": "dbdda3da33ed31e9",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-06T08:08:01.645117Z",
+      "attemptedAt": "2026-12-06T12:06:54.108623Z",
       "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
