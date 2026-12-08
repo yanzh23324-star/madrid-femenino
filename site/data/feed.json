@@ -507,7 +507,7 @@
     "revision": "72d592a41ac536e1",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-08T03:37:03.687916Z",
+      "attemptedAt": "2026-12-08T11:17:08.903234Z",
       "pending": 5,
       "error": "部分标题翻译失败，保留原题"
     }
@@ -776,9 +776,9 @@
       }
     ],
     "checkedAt": "2026-12-07T08:53:34.837798Z",
-    "attemptedAt": "2026-12-07T08:53:34.837798Z",
+    "attemptedAt": "2026-12-08T11:14:33.665369Z",
     "revision": "97f59cf6ca74eb90",
-    "error": null
+    "error": "来源网络连接失败，保留旧数据"
   },
   "mode": "github",
   "schedule": {
