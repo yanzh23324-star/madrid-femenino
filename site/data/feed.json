@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "Real Madrid-Madrid CFF: vuelve la Liga F",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-07",
+        "publishedAt": "2026-12-07T09:23:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/previas/previa-real-madrid-madrid-cff-j13-liga-f-07-12-2026",
+        "titleZh": "马德里-皇马 CFF:西班牙女足甲级联赛回来",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Real Madrid-Madrid CFF: vuelve la Liga F",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-08T03:37:03.687916Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Resultados de las madridistas convocadas con sus selecciones",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-05",
@@ -482,25 +500,15 @@
           "translatedAt": "2026-11-02T18:30:29.845051Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Athenea, 150 partidos de Liga con el Real Madrid",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-01",
-        "publishedAt": "2026-11-01T19:36:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/athenea-150-partidos-liga-01-11-2026",
-        "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-07T13:42:22.778286Z",
-    "attemptedAt": "2026-12-07T13:42:22.778286Z",
-    "revision": "dbdda3da33ed31e9",
+    "checkedAt": "2026-12-08T03:36:07.485491Z",
+    "attemptedAt": "2026-12-08T03:36:07.485491Z",
+    "revision": "72d592a41ac536e1",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-07T13:43:22.941181Z",
-      "pending": 6,
+      "attemptedAt": "2026-12-08T03:37:03.687916Z",
+      "pending": 5,
       "error": "部分标题翻译失败，保留原题"
     }
   },
