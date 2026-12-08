@@ -503,11 +503,11 @@
       }
     ],
     "checkedAt": "2026-12-08T03:36:07.485491Z",
-    "attemptedAt": "2026-12-08T03:36:07.485491Z",
+    "attemptedAt": "2026-12-08T15:36:58.277217Z",
     "revision": "72d592a41ac536e1",
-    "error": null,
+    "error": "来源网络连接失败，保留旧数据",
     "translationStatus": {
-      "attemptedAt": "2026-12-08T11:17:08.903234Z",
+      "attemptedAt": "2026-12-08T15:39:36.351044Z",
       "pending": 5,
       "error": "部分标题翻译失败，保留原题"
     }
