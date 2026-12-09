@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "El Real Madrid firma una goleada histórica en el Di Stéfano",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-08",
+        "publishedAt": "2026-12-08T17:29:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "比赛战报",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/cronica-real-madrid-madrid-cff-08-12-2026",
+        "titleZh": "皇马在迪斯蒂法诺签署了历史性的进球",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "El Real Madrid firma una goleada histórica en el Di Stéfano",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-09T01:55:19.550662Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Real Madrid-Madrid CFF: vuelve la Liga F",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-07",
@@ -482,32 +500,14 @@
           "translatedAt": "2026-11-05T18:48:59.193190Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Athenea, candidata al FIFPRO World11 Femenino de 2026",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-02",
-        "publishedAt": "2026-11-02T16:06:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/athenea-mejor-once-fifpro-02-11-2026",
-        "titleZh": "2026年FIFPRO世界11女性候选人阿特内亚",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Athenea, candidata al FIFPRO World11 Femenino de 2026",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-02T18:30:29.845051Z",
-          "method": "neural-model"
-        }
       }
     ],
-    "checkedAt": "2026-12-08T03:36:07.485491Z",
-    "attemptedAt": "2026-12-08T15:36:58.277217Z",
-    "revision": "72d592a41ac536e1",
-    "error": "来源网络连接失败，保留旧数据",
+    "checkedAt": "2026-12-09T01:54:27.854584Z",
+    "attemptedAt": "2026-12-09T01:54:27.854584Z",
+    "revision": "8af8eee225a83149",
+    "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-08T15:39:36.351044Z",
+      "attemptedAt": "2026-12-09T01:55:19.550662Z",
       "pending": 5,
       "error": "部分标题翻译失败，保留原题"
     }
