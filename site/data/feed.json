@@ -2,6 +2,34 @@
   "news": {
     "items": [
       {
+        "title": "Alavés-Real Madrid: último partido de Liga en 2026",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-11",
+        "publishedAt": "2026-12-11T10:43:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/previas/alaves-real-madrid-a-por-los-tres-puntos-en-el-ultimo-partido-de-liga-del-ano-11-12-2026",
+        "titleZh": "阿拉维斯-皇马:2026年的最后一场联赛比赛",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Alavés-Real Madrid: último partido de Liga en 2026",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-12T05:56:54.144216Z",
+          "method": "neural-model"
+        }
+      },
+      {
+        "title": "Silvia Cristóbal, jugadora Cinco Estrellas Mahou de noviembre",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-10",
+        "publishedAt": "2026-12-10T17:00:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/silvia-cristobal-jugadora-cinco-estrellas-mahou-de-noviembre-10-12-2026",
+        "translationError": "标题中的数字未完整保留"
+      },
+      {
         "title": "El Real Madrid prepara el partido frente al Alavés",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-10",
@@ -464,51 +492,15 @@
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/ruedas-de-prensa/pau-quesada-09-11-2026",
         "translationError": "译名标记未完整保留"
-      },
-      {
-        "title": "Empate en Lezama",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-07",
-        "publishedAt": "2026-11-07T08:13:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "比赛战报",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/cronica-athletic-club-real-madrid-07-11-2026",
-        "titleZh": "在莱萨马的竞赛",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Empate en Lezama",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-07T20:18:06.959646Z",
-          "method": "neural-model"
-        }
-      },
-      {
-        "title": "Athletic Club-Real Madrid: salida exigente en la Liga F",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-06",
-        "publishedAt": "2026-11-06T15:43:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/previas/previa-athletic-club-real-madrid-j10-liga-f-06-11-2026",
-        "titleZh": "毕尔巴鄂竞技-皇马:在西班牙女足甲级联赛上要求的输出",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Athletic Club-Real Madrid: salida exigente en la Liga F",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-06T21:35:16.204097Z",
-          "method": "neural-model"
-        }
       }
     ],
-    "checkedAt": "2026-12-11T12:06:00.416059Z",
-    "attemptedAt": "2026-12-11T12:06:00.416059Z",
-    "revision": "f38bcb66e5bb083f",
+    "checkedAt": "2026-12-12T05:56:01.337519Z",
+    "attemptedAt": "2026-12-12T05:56:01.337519Z",
+    "revision": "f84ea5dc34aa32b0",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-11T15:45:11.191386Z",
-      "pending": 5,
+      "attemptedAt": "2026-12-12T05:56:54.144216Z",
+      "pending": 6,
       "error": "部分标题翻译失败，保留原题"
     }
   },
