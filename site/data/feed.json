@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "El Real Madrid remonta en Vitoria",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-12",
+        "publishedAt": "2026-12-12T09:30:48.000Z",
+        "source": "皇家马德里官网",
+        "category": "比赛战报",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/cronica-alaves-rea-madrid-j12-liga-f-12-12-2026",
+        "titleZh": "在维多利亚,皇马起",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "El Real Madrid remonta en Vitoria",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-12T22:23:23.052710Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Alavés-Real Madrid: último partido de Liga en 2026",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-11",
@@ -482,25 +500,15 @@
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/schroder-premio-golden-girl-2026-09-11-2026",
         "translationError": "译名标记未完整保留"
-      },
-      {
-        "title": "Pau Quesada: “Llegamos con muchas ganas ante un rival extremadamente competitivo\"",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-09",
-        "publishedAt": "2026-11-09T13:23:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/ruedas-de-prensa/pau-quesada-09-11-2026",
-        "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-12T05:56:01.337519Z",
-    "attemptedAt": "2026-12-12T05:56:01.337519Z",
-    "revision": "f84ea5dc34aa32b0",
+    "checkedAt": "2026-12-12T22:22:35.570765Z",
+    "attemptedAt": "2026-12-12T22:22:35.570765Z",
+    "revision": "86ef1a6be73dfbc6",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-12T15:04:23.431555Z",
-      "pending": 6,
+      "attemptedAt": "2026-12-12T22:23:23.052710Z",
+      "pending": 5,
       "error": "部分标题翻译失败，保留原题"
     }
   },
