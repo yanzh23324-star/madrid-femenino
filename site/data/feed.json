@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "Schröder recibe el Golden Boy 2026",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-14",
+        "publishedAt": "2026-12-14T15:00:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/schroder-premio-golden-girl-2026-09-11-2026",
+        "titleZh": "施罗德获得了2026年的金男孩",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Schröder recibe el Golden Boy 2026",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-14T17:36:56.001067Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "El Real Madrid remonta en Vitoria",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-12",
@@ -490,25 +508,15 @@
           "translatedAt": "2026-11-09T18:53:49.657476Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Schröder, premio Golden Girl 2026",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-09",
-        "publishedAt": "2026-11-09T15:00:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/schroder-premio-golden-girl-2026-09-11-2026",
-        "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-14T01:59:13.349581Z",
-    "attemptedAt": "2026-12-14T01:59:13.349581Z",
-    "revision": "095f4f9bd9ac062c",
+    "checkedAt": "2026-12-14T17:35:50.000216Z",
+    "attemptedAt": "2026-12-14T17:35:50.000216Z",
+    "revision": "3276478f5d18e092",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-14T14:52:17.731153Z",
-      "pending": 5,
+      "attemptedAt": "2026-12-14T17:36:56.001067Z",
+      "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
   },
