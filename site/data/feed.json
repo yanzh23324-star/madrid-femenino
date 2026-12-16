@@ -2,6 +2,42 @@
   "news": {
     "items": [
       {
+        "title": "Roma-Real Madrid: último partido de la primera fase de la Women’s Champions League",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-16",
+        "publishedAt": "2026-12-16T12:48:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/previas/previa-roma-real-madrid-j6-womens-champions-league-16-12-2026",
+        "titleZh": "罗马-皇马:女足冠军联赛第一阶段的最后一场比赛",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Roma-Real Madrid: último partido de la primera fase de la Women’s Champions League",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-16T07:01:15.977917Z",
+          "method": "neural-model"
+        }
+      },
+      {
+        "title": "Convocatoria del Real Madrid contra la Roma",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-15",
+        "publishedAt": "2026-12-15T16:21:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/convocatorias/convocatoria-del-real-madrid-contra-la-roma-15-12-2026",
+        "titleZh": "皇马对阵Roma的比赛大名单",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Convocatoria del Real Madrid contra la Roma",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-16T07:01:15.977917Z",
+          "method": "football-rule"
+        }
+      },
+      {
         "title": "Último entrenamiento antes del partido contra la Roma",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-15",
@@ -472,43 +508,15 @@
           "translatedAt": "2026-11-14T14:15:02.801511Z",
           "method": "football-rule"
         }
-      },
-      {
-        "title": "Athenea, Jugadora Cinco Estrellas Mahou de octubre",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-12",
-        "publishedAt": "2026-11-12T10:43:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/athenea-jugadora-cinco-estrellas-mahou-de-octubre-12-11-2026",
-        "translationError": "标题中的数字未完整保留"
-      },
-      {
-        "title": "Minuto de silencio en el Di Stéfano por los fallecidos en el accidente ferroviario de Urda y por Jesús de Miguel",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-10",
-        "publishedAt": "2026-11-10T17:15:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/minuto-de-silencio-en-el-di-stefano-por-los-fallecidos-en-el-accidente-ferroviario-de-urda-y-por-jesus-de-miguel-10-11-2026",
-        "titleZh": "在迪斯蒂法诺为乌尔达铁路事故中丧生的人和米歇尔的耶稣表示沉默一分钟",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Minuto de silencio en el Di Stéfano por los fallecidos en el accidente ferroviario de Urda y por Jesús de Miguel",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-10T23:28:49.948500Z",
-          "method": "neural-model"
-        }
       }
     ],
-    "checkedAt": "2026-12-15T14:04:11.322201Z",
-    "attemptedAt": "2026-12-15T14:04:11.322201Z",
-    "revision": "dc22561cdf30a00a",
+    "checkedAt": "2026-12-16T07:00:21.469263Z",
+    "attemptedAt": "2026-12-16T07:00:21.469263Z",
+    "revision": "e73a4aa7c83a6ef7",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-15T19:50:45.460883Z",
-      "pending": 5,
+      "attemptedAt": "2026-12-16T07:01:15.977917Z",
+      "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
   },
