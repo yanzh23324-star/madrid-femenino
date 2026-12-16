@@ -515,7 +515,7 @@
     "revision": "e73a4aa7c83a6ef7",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-16T07:01:15.977917Z",
+      "attemptedAt": "2026-12-16T11:55:48.655932Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
@@ -770,8 +770,8 @@
         "source": "皇家马德里官网"
       }
     ],
-    "checkedAt": "2026-12-15T19:49:53.926557Z",
-    "attemptedAt": "2026-12-15T19:49:53.926557Z",
+    "checkedAt": "2026-12-16T11:55:00.881653Z",
+    "attemptedAt": "2026-12-16T11:55:00.881653Z",
     "revision": "f0f3bcfe8efe7926",
     "error": null
   },
