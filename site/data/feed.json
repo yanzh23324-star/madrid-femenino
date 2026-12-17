@@ -515,26 +515,13 @@
     "revision": "9487dc9b96783d11",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-17T06:10:41.059162Z",
+      "attemptedAt": "2026-12-17T06:33:22.699469Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
   },
   "fixtures": {
     "items": [
-      {
-        "id": "26d1fz560c8pi3fswzor1hp1w",
-        "date": "2026-11-01",
-        "kickoff": "2026-11-01T18:00:00Z",
-        "home": "塞维利亚",
-        "away": "皇马",
-        "competition": "Liga F",
-        "status": "finished",
-        "score": "1–3",
-        "venue": "Estadio Jesús Navas",
-        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
-        "source": "皇家马德里官网"
-      },
       {
         "id": "26ylajig9ms0d3l2t47xvnggk",
         "date": "2026-11-07",
@@ -633,8 +620,8 @@
         "home": "罗马",
         "away": "皇马",
         "competition": "欧冠",
-        "status": "scheduled",
-        "score": null,
+        "status": "finished",
+        "score": "1–6",
         "venue": "Stadio Tre Fontane",
         "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
         "source": "皇家马德里官网"
@@ -770,9 +757,9 @@
         "source": "皇家马德里官网"
       }
     ],
-    "checkedAt": "2026-12-16T11:55:00.881653Z",
-    "attemptedAt": "2026-12-16T11:55:00.881653Z",
-    "revision": "f0f3bcfe8efe7926",
+    "checkedAt": "2026-12-17T06:32:44.408313Z",
+    "attemptedAt": "2026-12-17T06:32:44.408313Z",
+    "revision": "d798116975ec575f",
     "error": null
   },
   "mode": "github",
