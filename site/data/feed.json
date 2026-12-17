@@ -2,20 +2,20 @@
   "news": {
     "items": [
       {
-        "title": "El Real Madrid conocerá mañana a su rival en el playoff de acceso a cuartos de la Women's Champions League",
+        "title": "El Real Madrid conocerá hoy a su rival en el playoff de acceso a cuartos de la Women's Champions League",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-17",
         "publishedAt": "2026-12-17T08:00:00.000Z",
         "source": "皇家马德里官网",
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/el-real-madrid-conocera-este-viernes-a-su-rival-en-el-playoff-de-acceso-a-cuartos-de-la-womens-champions-league-16-12-2026",
-        "titleZh": "皇马将明天在女足欧冠四分之一进场季后赛中遇见其对手",
+        "titleZh": "今天,皇马将在女足欧冠四分之一进场季后赛中与竞争对手见面",
         "translation": {
           "kind": "machine",
           "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "El Real Madrid conocerá mañana a su rival en el playoff de acceso a cuartos de la Women's Champions League",
+          "sourceTitle": "El Real Madrid conocerá hoy a su rival en el playoff de acceso a cuartos de la Women's Champions League",
           "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-12-17T00:16:42.044894Z",
+          "translatedAt": "2026-12-17T22:52:42.017489Z",
           "method": "neural-model"
         }
       },
@@ -510,12 +510,12 @@
         }
       }
     ],
-    "checkedAt": "2026-12-17T19:05:28.692675Z",
-    "attemptedAt": "2026-12-17T19:05:28.692675Z",
-    "revision": "9487dc9b96783d11",
+    "checkedAt": "2026-12-17T22:51:44.624745Z",
+    "attemptedAt": "2026-12-17T22:51:44.624745Z",
+    "revision": "6c51bf8cea7ebe58",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-17T19:06:19.328011Z",
+      "attemptedAt": "2026-12-17T22:52:42.017489Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
