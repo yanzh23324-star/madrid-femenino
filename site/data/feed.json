@@ -2,6 +2,42 @@
   "news": {
     "items": [
       {
+        "title": "El Real Madrid conocerá mañana a su rival en el playoff de acceso a cuartos de la Women's Champions League",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-17",
+        "publishedAt": "2026-12-17T08:00:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/el-real-madrid-conocera-este-viernes-a-su-rival-en-el-playoff-de-acceso-a-cuartos-de-la-womens-champions-league-16-12-2026",
+        "titleZh": "皇马将明天在女足欧冠四分之一进场季后赛中遇见其对手",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "El Real Madrid conocerá mañana a su rival en el playoff de acceso a cuartos de la Women's Champions League",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-17T00:16:42.044894Z",
+          "method": "neural-model"
+        }
+      },
+      {
+        "title": "El Real Madrid golea en Roma y se clasifica para el playoff como cabeza de serie",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-16",
+        "publishedAt": "2026-12-16T21:50:52.000Z",
+        "source": "皇家马德里官网",
+        "category": "比赛战报",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/cronica-roma-real-madrid-j6-wcl-16-12-2026",
+        "titleZh": "皇马在罗马进球,并作为首席赛事主角进入季后赛",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "El Real Madrid golea en Roma y se clasifica para el playoff como cabeza de serie",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-17T00:16:42.044894Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Roma-Real Madrid: último partido de la primera fase de la Women’s Champions League",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-16",
@@ -472,50 +508,14 @@
           "translatedAt": "2026-11-14T23:06:17.666047Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Real Madrid-Badalona: a prolongar la racha en el Di Stéfano",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-14",
-        "publishedAt": "2026-11-14T20:12:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/previas/real-madrid-badalona-a-prolongar-la-racha-en-el-di-stefano-13-11-2026",
-        "titleZh": "皇马-Badalona:在迪斯蒂法诺中延长航线",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Real Madrid-Badalona: a prolongar la racha en el Di Stéfano",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-13T17:50:04.981685Z",
-          "method": "neural-model"
-        }
-      },
-      {
-        "title": "Convocatoria del Real Madrid contra el Badalona",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-14",
-        "publishedAt": "2026-11-14T10:00:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/convocatorias/convocatoria-del-real-madrid-contra-el-badalona-14-11-2026",
-        "titleZh": "皇马对阵Badalona的比赛大名单",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Convocatoria del Real Madrid contra el Badalona",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-14T14:15:02.801511Z",
-          "method": "football-rule"
-        }
       }
     ],
-    "checkedAt": "2026-12-16T18:03:24.134485Z",
-    "attemptedAt": "2026-12-16T18:03:24.134485Z",
-    "revision": "fc7346c61564e86c",
+    "checkedAt": "2026-12-17T00:15:56.412980Z",
+    "attemptedAt": "2026-12-17T00:15:56.412980Z",
+    "revision": "3fb9e72a00d11488",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-16T18:04:15.689751Z",
+      "attemptedAt": "2026-12-17T00:16:42.044894Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
