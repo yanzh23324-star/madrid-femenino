@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "Roma-Real Madrid en el playoff de acceso a cuartos de la Women's Champions League",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-18",
+        "publishedAt": "2026-12-18T09:05:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/actualidad/sorteo-playoff-de-acceso-a-cuartos-de-la-womens-champions-league-18-12-2026",
+        "titleZh": "罗马-皇马在女足欧冠四分之一进场季后赛中",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Roma-Real Madrid en el playoff de acceso a cuartos de la Women's Champions League",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-18T16:20:39.925989Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "El Real Madrid conocerá hoy a su rival en el playoff de acceso a cuartos de la Women's Champions League",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-17",
@@ -490,32 +508,14 @@
           "translatedAt": "2026-11-16T11:36:15.101552Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Empate en el Di Stéfano",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-14",
-        "publishedAt": "2026-11-14T21:33:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "比赛战报",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/empate-en-el-di-stefano-14-11-2026",
-        "titleZh": "在迪斯蒂法诺上打",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Empate en el Di Stéfano",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-14T23:06:17.666047Z",
-          "method": "neural-model"
-        }
       }
     ],
-    "checkedAt": "2026-12-18T09:46:19.002987Z",
-    "attemptedAt": "2026-12-18T09:46:19.002987Z",
-    "revision": "c4252c35f9a046ff",
+    "checkedAt": "2026-12-18T16:19:55.992787Z",
+    "attemptedAt": "2026-12-18T16:19:55.992787Z",
+    "revision": "d4c729c24a2bbb4b",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-18T09:46:58.310648Z",
+      "attemptedAt": "2026-12-18T16:20:39.925989Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
