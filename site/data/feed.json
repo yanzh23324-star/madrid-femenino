@@ -4,8 +4,8 @@
       {
         "title": "Argual-Real Madrid: a por el pase a cuartos de la Copa de la Reina",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-12-18",
-        "publishedAt": "2026-12-18T16:26:00.000Z",
+        "publishedDate": "2026-12-19",
+        "publishedAt": "2026-12-19T16:26:00.000Z",
         "source": "皇家马德里官网",
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/previas/argual-real-madrid-a-por-el-pase-a-cuartos-de-la-copa-de-la-reina-18-12-2026",
@@ -510,12 +510,12 @@
         }
       }
     ],
-    "checkedAt": "2026-12-18T21:12:17.145251Z",
-    "attemptedAt": "2026-12-18T21:12:17.145251Z",
-    "revision": "7b8d9239a2f2df93",
+    "checkedAt": "2026-12-19T00:37:27.571601Z",
+    "attemptedAt": "2026-12-19T00:37:27.571601Z",
+    "revision": "bcd60b9e649cf8a3",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-18T21:13:09.089620Z",
+      "attemptedAt": "2026-12-19T00:38:13.788472Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
