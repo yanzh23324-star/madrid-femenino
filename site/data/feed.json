@@ -20,6 +20,24 @@
         }
       },
       {
+        "title": "Convocatoria del Real Madrid para el encuentro ante el Argual",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-19",
+        "publishedAt": "2026-12-19T11:00:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "官方动态",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/convocatorias/convocatoria-del-real-madrid-ante-el-argual-19-12-2026",
+        "titleZh": "皇马召开阿尔瓜尔前的会议",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Convocatoria del Real Madrid para el encuentro ante el Argual",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-19T13:20:40.330532Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Roma-Real Madrid en el playoff de acceso a cuartos de la Women's Champions League",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-18",
@@ -490,32 +508,14 @@
         "category": "官方动态",
         "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/ruedas-de-prensa/rueda-de-prensa-17-11-2026",
         "translationError": "译名标记未完整保留"
-      },
-      {
-        "title": "Último entrenamiento antes de recibir al Inter de Milán",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-17",
-        "publishedAt": "2026-11-17T09:44:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/entrenamientos/ultimo-entrenamiento-antes-del-partido-contra-el-inter-17-11-2026",
-        "titleZh": "在接受米兰国际米兰之前的最后一次训练",
-        "translation": {
-          "kind": "machine",
-          "engine": "nllb-es-zh-football-v1",
-          "sourceTitle": "Último entrenamiento antes de recibir al Inter de Milán",
-          "glossaryRevision": "2b5477aa62756a42",
-          "translatedAt": "2026-11-17T22:57:59.880214Z",
-          "method": "neural-model"
-        }
       }
     ],
-    "checkedAt": "2026-12-19T06:23:37.441678Z",
-    "attemptedAt": "2026-12-19T06:23:37.441678Z",
-    "revision": "bcd60b9e649cf8a3",
+    "checkedAt": "2026-12-19T13:19:55.415898Z",
+    "attemptedAt": "2026-12-19T13:19:55.415898Z",
+    "revision": "9e6aa5ccb5d736ee",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-19T06:24:23.684940Z",
+      "attemptedAt": "2026-12-19T13:20:40.330532Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
