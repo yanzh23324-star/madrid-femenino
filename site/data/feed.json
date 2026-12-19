@@ -510,12 +510,12 @@
         "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-19T13:19:55.415898Z",
-    "attemptedAt": "2026-12-19T13:19:55.415898Z",
-    "revision": "9e6aa5ccb5d736ee",
+    "checkedAt": "2026-12-19T18:30:44.993148Z",
+    "attemptedAt": "2026-12-19T18:30:44.993148Z",
+    "revision": "42f8621243cb1b6e",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-19T13:20:40.330532Z",
+      "attemptedAt": "2026-12-19T18:31:32.820220Z",
       "pending": 4,
       "error": "部分标题翻译失败，保留原题"
     }
