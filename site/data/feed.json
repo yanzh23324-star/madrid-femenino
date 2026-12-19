@@ -2,6 +2,24 @@
   "news": {
     "items": [
       {
+        "title": "Clasificadas para los cuartos de final de la Copa de la Reina",
+        "summary": "西班牙语原文 · 阅读官方报道 ↗",
+        "publishedDate": "2026-12-19",
+        "publishedAt": "2026-12-19T16:37:00.000Z",
+        "source": "皇家马德里官网",
+        "category": "比赛战报",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/cronicas/cronica-argual-real-madrid-19-12-2026",
+        "titleZh": "排名为王后杯四分之一",
+        "translation": {
+          "kind": "machine",
+          "engine": "nllb-es-zh-football-v1",
+          "sourceTitle": "Clasificadas para los cuartos de final de la Copa de la Reina",
+          "glossaryRevision": "2b5477aa62756a42",
+          "translatedAt": "2026-12-19T22:15:48.874600Z",
+          "method": "neural-model"
+        }
+      },
+      {
         "title": "Argual-Real Madrid: a por el pase a cuartos de la Copa de la Reina",
         "summary": "西班牙语原文 · 阅读官方报道 ↗",
         "publishedDate": "2026-12-19",
@@ -498,25 +516,15 @@
           "translatedAt": "2026-11-17T22:57:59.880214Z",
           "method": "neural-model"
         }
-      },
-      {
-        "title": "Pau Quesada: “Necesitamos una versión muy buena del Real Madrid para ganar al Inter\"",
-        "summary": "西班牙语原文 · 阅读官方报道 ↗",
-        "publishedDate": "2026-11-17",
-        "publishedAt": "2026-11-17T14:00:00.000Z",
-        "source": "皇家马德里官网",
-        "category": "官方动态",
-        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo-femenino/ruedas-de-prensa/rueda-de-prensa-17-11-2026",
-        "translationError": "译名标记未完整保留"
       }
     ],
-    "checkedAt": "2026-12-19T18:30:44.993148Z",
-    "attemptedAt": "2026-12-19T18:30:44.993148Z",
-    "revision": "42f8621243cb1b6e",
+    "checkedAt": "2026-12-19T22:15:06.582551Z",
+    "attemptedAt": "2026-12-19T22:15:06.582551Z",
+    "revision": "7e900eb83e9701c8",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-19T18:31:32.820220Z",
-      "pending": 4,
+      "attemptedAt": "2026-12-19T22:15:48.874600Z",
+      "pending": 3,
       "error": "部分标题翻译失败，保留原题"
     }
   },
