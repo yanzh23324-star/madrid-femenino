@@ -523,26 +523,13 @@
     "revision": "9eb140d0774bef43",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-23T02:31:58.018001Z",
+      "attemptedAt": "2026-12-23T06:30:44.524067Z",
       "pending": 3,
       "error": "部分标题翻译失败，保留原题"
     }
   },
   "fixtures": {
     "items": [
-      {
-        "id": "26ylajig9ms0d3l2t47xvnggk",
-        "date": "2026-11-07",
-        "kickoff": "2026-11-07T15:00:00Z",
-        "home": "毕尔巴鄂竞技",
-        "away": "皇马",
-        "competition": "Liga F",
-        "status": "finished",
-        "score": "1–1",
-        "venue": "Estadio Santa María de Lezama",
-        "url": "https://www.realmadrid.com/es-ES/calendario?filter-football=primer-equipo-femenino",
-        "source": "皇家马德里官网"
-      },
       {
         "id": "3ixvwv70u6zbisv4yfneh9q8k",
         "date": "2026-11-10",
@@ -804,9 +791,9 @@
         "source": "皇家马德里官网"
       }
     ],
-    "checkedAt": "2026-12-22T06:59:55.108377Z",
-    "attemptedAt": "2026-12-22T06:59:55.108377Z",
-    "revision": "1dabbbe06928f47d",
+    "checkedAt": "2026-12-23T06:29:55.608591Z",
+    "attemptedAt": "2026-12-23T06:29:55.608591Z",
+    "revision": "9ee7d8455ba02133",
     "error": null
   },
   "mode": "github",
