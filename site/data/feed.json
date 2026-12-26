@@ -518,12 +518,12 @@
         }
       }
     ],
-    "checkedAt": "2026-12-25T20:36:55.206141Z",
-    "attemptedAt": "2026-12-25T20:36:55.206141Z",
+    "checkedAt": "2026-12-26T01:16:32.604757Z",
+    "attemptedAt": "2026-12-26T01:16:32.604757Z",
     "revision": "9eb140d0774bef43",
     "error": null,
     "translationStatus": {
-      "attemptedAt": "2026-12-25T20:37:43.821784Z",
+      "attemptedAt": "2026-12-26T01:17:25.477845Z",
       "pending": 3,
       "error": "部分标题翻译失败，保留原题"
     }
